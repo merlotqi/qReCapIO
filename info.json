@@ -1,0 +1,11 @@
+{
+	"type" : "I/O",
+	"core" : true,
+	"name" : "ReCap",
+	"description": "Add ReCap read/write capability.",
+	"authors" : [
+		{
+			"name" : "Merlot Qi"
+		}
+	]
+}
